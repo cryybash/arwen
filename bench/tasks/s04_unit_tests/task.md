@@ -1,0 +1,1 @@
+This is the source of a local coding agent. Add unit tests for `edit_file` in tools.py, using the standard library unittest module, in a new file tests/test_tools.py. Cover at least: a successful edit, `old_text` not found, and `old_text` matching more than one location. The tests must pass with `python -m unittest discover tests`. Don't change tools.py.

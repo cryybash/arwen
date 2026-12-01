@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Arwen — launch from any directory
+#
+#   arwen [dir]            start in a project folder (default: current dir)
+#   arwen --version        banner line
+#   arwen --task "..." --root DIR --result-json out.json   headless (bench)
+#
+# Environment variables:
+#   ARWEN_OLLAMA_URL    Ollama server URL        (default: http://localhost:11434;
+#                       a URL pointing at this machine itself becomes localhost)
+#   ARWEN_MODEL        Model override, "provider:id" or bare Ollama id
+#   ARWEN_NUM_CTX      Context window size       (default: 20480)
+#   ARWEN_COMPACT_AT   Fraction of num_ctx that triggers auto-compaction (default: 0.55)
+#   ARWEN_AUTO_COMPACT on|off — summarize old turns when the window fills (default: on)
+#   ARWEN_MAX_TOOL_ROUNDS  Hard safety cap per user turn (default: 96)
+#   ARWEN_THINK        Reasoning level off|low|medium|high (default: high)
+#   ARWEN_9ROUTER_URL  9router gateway URL       (default: http://localhost:20128)
+#   ARWEN_9ROUTER_KEY  9router API key (or store it with /9router key)
+
+# Resolve the repo from this script (following any symlink), so the same
+# launcher works wherever the repo was cloned. Override with ARWEN_HOME if
+# you keep the checkout somewhere unusual.
+SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+ARWEN_HOME="${ARWEN_HOME:-$(dirname "$SELF")}"
+VENV="${ARWEN_VENV:-$ARWEN_HOME/venv}"
+
+if [ ! -d "$VENV" ]; then
+    echo "Error: Arwen's venv not found at $VENV"
+    echo "Run: cd \"$ARWEN_HOME\" && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt"
+    exit 1
+fi
+
+if [ -n "$1" ] && [[ "$1" != --* && ! -d "$1" ]]; then
+    echo "Error: Directory not found: $1"
+    exit 1
+fi
+
+source "$VENV/bin/activate"
+exec env PYTHONPATH="$ARWEN_HOME${PYTHONPATH:+:$PYTHONPATH}" python3 "$ARWEN_HOME/arwen.py" "$@"

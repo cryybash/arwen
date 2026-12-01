@@ -1,0 +1,15 @@
+{
+  "model": "ollama:hf.co/Volko76/Qwen3.5-122B-A10B-Q3_K_S-MERGED:Q3_K_S",
+  "think": "medium",
+  "num_ctx": 16384,
+  "keep_alive": -1,
+  "auto_compact": true,
+  "compact_at": 0.5,
+  "max_tool_rounds": 40,
+  "bench_timeout": 900,
+  "ollama_url": "http://localhost:11434",
+  "router_url": "http://localhost:20128",
+  "router_key": "",
+  "btw_model": null,
+  "theme": "auto"
+}

@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.claude/
+bench/results/
+.arwen/
+.env
+.env.*
+*.key
+*.pem
+*.log
+.DS_Store

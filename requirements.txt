@@ -1,0 +1,7 @@
+requests
+rich
+prompt_toolkit
+duckduckgo-search
+chromadb
+sentence-transformers
+lxml

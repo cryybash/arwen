@@ -1,0 +1,1 @@
+Add a function `is_palindrome(text)` to strings_ext.py. It ignores case, spaces and punctuation: `"A man, a plan, a canal: Panama"` is a palindrome, `"hello"` is not, and the empty string counts as a palindrome. Add unittest tests for it in test_strings_ext.py.

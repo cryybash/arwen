@@ -1,0 +1,1 @@
+This is the source of a local coding agent. Add a `/pwd` slash command to agent.py that prints the agent's working directory (the `WORK_DIR` value), and list `/pwd` in the `/help` output under the Session section. Follow the style of the existing commands in `handle_command`.

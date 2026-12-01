@@ -1,0 +1,1 @@
+Add a `--json` flag to cli.py. With `--json` it prints the inventory as a JSON list of objects with keys `name` and `qty` (in the same order as the table) instead of the table. Without the flag, output stays exactly as it is now. Put any JSON formatting helper in formatter.py next to `format_table`.

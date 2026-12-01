@@ -1,0 +1,1 @@
+`parse_duration("1h30m")` in durations.py returns 9000 but should return 5400 seconds. First add a unittest in a new file test_durations.py that reproduces the bug, then fix the code so the test passes.

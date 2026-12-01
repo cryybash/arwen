@@ -1,0 +1,1 @@
+This is the source of a local coding agent. What is the maximum number of tool-calling rounds the agent allows for a single user message, and which constant sets it? Write the answer to answer.txt as a single line `CONSTANT_NAME=value`. Don't change any code.

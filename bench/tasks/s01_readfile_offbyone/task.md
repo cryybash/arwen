@@ -1,0 +1,1 @@
+This is the source of a local coding agent. In tools.py, `read_file(path, start_line=2, end_line=3)` returns the wrong lines: it skips line 2. Line numbers are 1-indexed and the range is inclusive. Fix the bug without changing the function's signature or output format.

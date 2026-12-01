@@ -1,0 +1,1 @@
+`slugify` in textutils.py is too naive. It must lowercase, drop punctuation, and join words with single dashes with no leading or trailing dash. Examples: `"Hello, World!"` -> `"hello-world"`, `"  a  b "` -> `"a-b"`, `"Rock & Roll -- 2024"` -> `"rock-roll-2024"`. Fix it.

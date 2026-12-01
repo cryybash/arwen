@@ -1,0 +1,1 @@
+For each .csv file in data/, count the data rows (not counting the header line, and ignoring blank lines). Write report.txt in the project root with one line per file in the form `filename,count`, sorted by filename. Don't modify the CSV files.

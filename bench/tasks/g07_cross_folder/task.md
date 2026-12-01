@@ -1,0 +1,1 @@
+There are two projects here, `projA/` and `projB/`. Each has a function that loads a config.json, but both ignore the file's `timeout` key and always use 30. Find both and fix them so the returned config uses the file's `timeout`, defaulting to 30 when the key is missing. Keep each function's name and return type.
