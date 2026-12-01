@@ -183,7 +183,7 @@ _PROJECT_CONTEXT: list[str] = []            # set by main(); wake turns run in a
 # Capture device: voice.json `input_device` (an ALSA pcm name). Set for the
 # JLab GO Talk: the PipeWire route delivers rumble/garbage for this device
 # while direct ALSA (plughw:CARD=Talk) delivers clean speech — measured with
-# simultaneous captures of the same utterance (see HANDOFF).
+# simultaneous captures of the same utterance (see DEVELOPMENT.md).
 _IN_DEV = _VCFG.get("input_device")
 EARS = listen_mod.Ears(
     glossary=_build_glossary(),

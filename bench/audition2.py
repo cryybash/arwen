@@ -6,7 +6,7 @@ round 1 (bench/audition.py). Run with the scratch venv:
   ~/.cache/arwen/scratch-tts/venv/bin/python bench/audition2.py --blind  # letters only
   ~/.cache/arwen/scratch-tts/venv/bin/python bench/audition2.py --play studio_heart question
 
-The question this round answers (HANDOFF "Expression/emotion"): Chatterbox's stock
+The question this round answers (ROADMAP "Expression/emotion"): Chatterbox's stock
 timbre is NOT heart/lily, so we render the five lines flat (Kokoro, the current
 default behaviour) against expressive (Chatterbox-Turbo, the speech director
 driving per-sentence exaggeration/cfg_weight) in two timbres — the stock synthetic

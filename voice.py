@@ -13,7 +13,7 @@ Design points, per ROADMAP §10:
   aloud — say "the diff's on screen" instead. Full detail stays on screen.
 - Voice config: ~/.config/arwen/voice.json (0600), written by bench/audition.py and by
   `/voice <name>`. Override the path with ARWEN_VOICE_FILE (tests do).
-- Engine gotchas are shimmed here once (see ROADMAP/HANDOFF): kokoro-onnx 0.4.7 feeds
+- Engine gotchas are shimmed here once (see ROADMAP/DEVELOPMENT): kokoro-onnx 0.4.7 feeds
   `speed` int32 where the v1.0 model declares float (session-level dtype shim), and
   speed < 1.0 crashes the model's decoder — synthesis always runs at 1.0 and pace is a
   pitch-preserving `ffmpeg atempo` pass in the player chain.
